@@ -18,6 +18,10 @@ Visor y aula BIM en el navegador: abre modelos **IFC 2x3, IFC 4 e IFC 4.3**, exp
 | Aprende BIM | 16 lecciones de la clase 16 de TPO204 con botones que mueven el visor: qué es BIM, CAD vs BIM, IFC, 3D–7D, LOD, federado, infraestructura, choques, flujo, rol del topógrafo, software (con logos), computador, Planbim, emprender y fuentes. |
 | Practica | Recorrido guiado de 8 misiones que se validan solas, ejercicios fácil/medio/reto con resultado, ticket de salida autocorregible (nota 1,0–7,0) y guía para abrir tu propio IFC. |
 
+## Desde una nube LiDAR
+
+En el [Clasificador LiDAR GeoIAN](https://ayam-arias.github.io/clasificador-lidar/) clasifica y segmenta una nube y presiona **"Abrir en Visor BIM ↗"**: el modelo LOD1 (edificios extruidos, árboles, postes, muros, cuerpos de agua y terreno MDT) llega aquí (`#lidar`) con sus atributos en la ficha (Pset `GeoIAN_LiDAR`). También puedes descargar el `.glb` y abrirlo con "Abrir IFC".
+
 ## Estructura
 
 ```

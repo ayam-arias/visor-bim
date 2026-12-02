@@ -20,7 +20,7 @@ const MODELS = [
   { id: 'aromos', name: 'Los Aromos · curso', files: ['losaromos'], src: 'Modelo propio del curso TPO204: nube LiDAR clasificada convertida en MDT y volúmenes LOD1.' },
 ];
 const FILE_DISC = { ss_building_architecture: 'Arquitectura', ss_building_structural: 'Estructura', ss_building_hvac: 'Climatización (HVAC)', ss_building_landscaping: 'Paisajismo y terreno', ss_infra_bridge: 'Puente', ss_infra_road: 'Camino', ss_infra_rail: 'Ferrocarril', ss_infra_plumbing: 'Alcantarillado', ss_infra_electrical: 'Electricidad', revit_arc: 'Arquitectura', revit_str: 'Estructura' };
-export const ES = { IfcWall: 'Muro', IfcWallStandardCase: 'Muro', IfcCurtainWall: 'Muro cortina', IfcSlab: 'Losa', IfcWindow: 'Ventana', IfcDoor: 'Puerta', IfcRoof: 'Techo', IfcBeam: 'Viga', IfcColumn: 'Columna', IfcFooting: 'Fundación', IfcMember: 'Perfil / montante', IfcPlate: 'Placa / panel', IfcCovering: 'Revestimiento', IfcRailing: 'Baranda', IfcStair: 'Escalera', IfcStairFlight: 'Tramo de escalera', IfcRamp: 'Rampa', IfcFurniture: 'Mobiliario', IfcFurnishingElement: 'Mobiliario', IfcSystemFurnitureElement: 'Mobiliario de sistema', IfcDuctSegment: 'Ducto', IfcAirTerminal: 'Difusor / terminal de aire', IfcPipeSegment: 'Tubería', IfcPipeFitting: 'Accesorio de tubería', IfcDistributionChamberElement: 'Cámara', IfcChimney: 'Chimenea', IfcEarthworksFill: 'Relleno de tierra', IfcGeographicElement: 'Terreno / elemento geográfico', IfcBuildingElementProxy: 'Elemento genérico', IfcCourse: 'Capa (pavimento / balasto)', IfcRoadPart: 'Parte de camino', IfcSurfaceFeature: 'Demarcación', IfcTrackElement: 'Elemento de vía (durmiente)', IfcRail: 'Riel', IfcSign: 'Señal', IfcElectricAppliance: 'Equipo eléctrico', IfcDiscreteAccessory: 'Accesorio', IfcFlowTerminal: 'Terminal (artefacto)', IfcFlowSegment: 'Segmento de flujo', IfcBearing: 'Apoyo', IfcPile: 'Pilote', IfcLightFixture: 'Luminaria', IfcSanitaryTerminal: 'Artefacto sanitario', IfcSpace: 'Recinto', IfcOpeningElement: 'Vano' };
+export const ES = { IfcWall: 'Muro', IfcWallStandardCase: 'Muro', IfcCurtainWall: 'Muro cortina', IfcSlab: 'Losa', IfcWindow: 'Ventana', IfcDoor: 'Puerta', IfcRoof: 'Techo', IfcBeam: 'Viga', IfcColumn: 'Columna', IfcFooting: 'Fundación', IfcMember: 'Perfil / montante', IfcPlate: 'Placa / panel', IfcCovering: 'Revestimiento', IfcRailing: 'Baranda', IfcStair: 'Escalera', IfcStairFlight: 'Tramo de escalera', IfcRamp: 'Rampa', IfcFurniture: 'Mobiliario', IfcFurnishingElement: 'Mobiliario', IfcSystemFurnitureElement: 'Mobiliario de sistema', IfcDuctSegment: 'Ducto', IfcAirTerminal: 'Difusor / terminal de aire', IfcPipeSegment: 'Tubería', IfcPipeFitting: 'Accesorio de tubería', IfcDistributionChamberElement: 'Cámara', IfcChimney: 'Chimenea', IfcEarthworksFill: 'Relleno de tierra', IfcGeographicElement: 'Terreno / elemento geográfico', IfcBuildingElementProxy: 'Elemento genérico', IfcCourse: 'Capa (pavimento / balasto)', IfcRoadPart: 'Parte de camino', IfcSurfaceFeature: 'Demarcación', IfcTrackElement: 'Elemento de vía (durmiente)', IfcRail: 'Riel', IfcSign: 'Señal', IfcElectricAppliance: 'Equipo eléctrico', IfcDiscreteAccessory: 'Accesorio', IfcFlowTerminal: 'Terminal (artefacto)', IfcFlowSegment: 'Segmento de flujo', IfcBearing: 'Apoyo', IfcPile: 'Pilote', IfcLightFixture: 'Luminaria', IfcSanitaryTerminal: 'Artefacto sanitario', IfcSpace: 'Recinto', IfcOpeningElement: 'Vano', IfcBuilding: 'Edificación LOD1 (LiDAR)', IfcBridge: 'Puente' };
 const PAL = ['#21A9D8', '#E8772A', '#6A1B9A', '#1E88E5', '#C2185B', '#00897B', '#8D6E63', '#5C6BC0', '#D81B60', '#43A047', '#F4511E', '#546E7A', '#7CB342', '#3949AB', '#FB8C00', '#26A69A', '#AD1457', '#827717'];
 const DISC_CAT = c => /IfcGeographic|IfcEarthworks|IfcCourse|IfcRoad|IfcPavement|IfcSurfaceFeature|IfcSign|IfcTrack|IfcRail\b/.test(c) ? 'Terreno e infraestructura'
   : /IfcColumn|IfcBeam|IfcFooting|IfcPile|IfcSlab|IfcBearing|IfcMember/.test(c) ? 'Estructura'
@@ -580,5 +580,27 @@ resize(); loop();
 export const V = { _inside: (o, p) => inside(o, p), S, load, select, selectGuid, selectFirst, setColor, setXray, setCad, setLod, setPhase, setCutFrac, setAll, isolateClasses, isolateDisc, fit, runClash, showClash, calc5d, ltab, rtab, refresh, renderLeft, toast, bus, MODELS, ES, camera, controls };
 window.GeoIAN = V;
 initAprende(V);
-const start = MODELS.find(m => '#' + m.id === location.hash) || MODELS[0];
-load(start.id);
+// ---------- Puente con el Clasificador LiDAR GeoIAN (#lidar): recibe un modelo LOD1 por postMessage ----------
+const okOrigin = o => o === 'https://ayam-arias.github.io' || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o) || o === location.origin;
+async function receiveLidar() {
+  msg('Esperando el modelo desde el Clasificador LiDAR…');
+  let got = false, tries = 0;
+  const ping = setInterval(() => { if (got || ++tries > 60 || !window.opener) { clearInterval(ping); if (!got) { msg(null); toast('No llegó ningún modelo LiDAR: abre este visor con el botón "Abrir en Visor BIM" del Clasificador LiDAR.'); load(MODELS[0].id); } return; } window.opener.postMessage({ type: 'geoian-bim-ready' }, '*'); }, 500);
+  window.addEventListener('message', async ev => {
+    if (got || !okOrigin(ev.origin) || !ev.data || ev.data.type !== 'geoian-lidar-model') return;
+    got = true; clearInterval(ping);
+    try {
+      const g = await gl.parseAsync(ev.data.glb, '');
+      const props = ev.data.props || {};
+      g.scene.traverse(o => { if (o.isMesh) { o.name ||= o.uuid; props[o.name] ||= { c: 'Elemento glTF', n: o.name }; } });
+      const meta = Object.assign({ schema: 'LOD1 desde LiDAR' }, ev.data.meta || {});
+      S.user = { M: { id: 'user', name: ev.data.name || 'Modelo LiDAR', src: 'Modelo LOD1 generado en el Clasificador LiDAR GeoIAN a partir de una nube de puntos (edificios extruidos, árboles, postes y terreno). Origen local: E/N/Z ' + (meta.origen || []).join(' / ') + (meta.epsg ? ' · EPSG:' + meta.epsg : '') + '.' }, parts: [{ group: g.scene, props, meta, file: 'lidar_lod1', glb: true }] };
+      let b = document.querySelector('#models [data-id=user]'); if (!b) { b = document.createElement('button'); b.dataset.id = 'user'; $('models').prepend(b); }
+      b.textContent = '🛰 ' + S.user.M.name;
+      await load('user');
+      toast('Modelo LiDAR recibido: ' + S.elems.length.toLocaleString('es-CL') + ' elementos');
+    } catch (e) { console.error(e); toast('No se pudo leer el modelo LiDAR: ' + (e.message || e)); load(MODELS[0].id); }
+  });
+}
+if (location.hash === '#lidar') receiveLidar();
+else { const start = MODELS.find(m => '#' + m.id === location.hash) || MODELS[0]; load(start.id); }
