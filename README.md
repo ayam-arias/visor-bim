@@ -60,6 +60,16 @@ International Organization for Standardization. (2024). *ISO 16739-1: Industry F
 
 Planbim. (2019). *Estándar BIM para proyectos públicos*. Corfo.
 
+## Uso de IA
+
+Parte del código y de los textos se desarrolló con asistencia de Claude (Anthropic). El autor es responsable del contenido.
+
+## Cómo citar
+
+Arias-Carrasco, I. (2026). *Visor BIM GeoIAN* [Software]. GitHub. https://github.com/ayam-arias/visor-bim
+
+GitHub también entrega la cita en APA y BibTeX con el botón "Cite this repository".
+
 ---
 © 2026 Ian Arias Carrasco · **GeoIAN** · Licencia MIT ·
 [Sitio](https://ayam-arias.github.io) · [LinkedIn](https://www.linkedin.com/in/ian-arias) · [Instagram @_geoia.n](https://www.instagram.com/_geoia.n) · [GitHub](https://github.com/ayam-arias) · [Correo](mailto:ian.arias.carrasco@gmail.com)
